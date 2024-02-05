@@ -26,6 +26,6 @@ Next `cd` into the poky repository and run the following to build the report HTM
 ./scripts/oe-build-perf-report -r "LOCAL_PATH_YOCTO_BUILDSTATS" --branch "master" --commit "663f1805742ff6fb6955719d0ab7846a425debcf" --branch2 "master" --html > test.html
 ```
 Note:
-- Add your local path to the `yocto-buildstats repo`
+- Add your local path to the `yocto-buildstats` repo
 - The above command builds the report in a file called `test.html`. You can access it in the root directory in poky.
 
