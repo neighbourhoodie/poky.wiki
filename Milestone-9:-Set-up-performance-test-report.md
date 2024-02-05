@@ -9,7 +9,7 @@ Report code: [Report code in poky repo](https://git.yoctoproject.org/poky/tree/s
 
 Notes: [Notes in google docs](https://docs.google.com/document/d/175Hd3W_OGtf0YgX7vaQF5juyFniqiK2Lsj2W9Is8MY8/edit)
 
-## Set up
+## Setup
 
 Clone both the report and data repo:
 ```bash
