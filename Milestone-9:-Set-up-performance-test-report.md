@@ -23,7 +23,7 @@ git clone https://git.yoctoproject.org/yocto-buildstats
 
 To build the report HTML run the following:
 ```bash
-./scripts/oe-build-perf-report -r "LOCAL_URL_YOCTO_BUILDSTATS" --branch "master" --commit "663f1805742ff6fb6955719d0ab7846a425debcf" --branch2 "master" --html > test.html
+./scripts/oe-build-perf-report -r "LOCAL_PATH_YOCTO_BUILDSTATS" --branch "master" --commit "663f1805742ff6fb6955719d0ab7846a425debcf" --branch2 "master" --html > test.html
 ```
 Note:
 - Add your local path to the `yocto-buildstats repo`
