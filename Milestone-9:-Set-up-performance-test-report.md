@@ -27,5 +27,5 @@ To build the report HTML run the following:
 ```
 Note:
 - Add your local path to the `yocto-buildstats repo`
-- The above command builds the report in a file called `test.html`. You can access it in the root folder in poky.
+- The above command builds the report in a file called `test.html`. You can access it in the root directory in poky.
 
