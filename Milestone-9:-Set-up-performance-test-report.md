@@ -29,3 +29,4 @@ Note:
 - Add your local path to the `yocto-buildstats` repo
 - The above command builds the report in a file called `test.html`. You can access it in the root directory in poky.
 
+Sending patch fixes wiki: https://github.com/neighbourhoodie/yocto-metrics/wiki#cve-patch-contributing-through-mailing-lists
